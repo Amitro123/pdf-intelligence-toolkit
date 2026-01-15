@@ -258,7 +258,8 @@ html = result.to_html()
 ```
 
 ## 📸 Screenshots
-*(Add your screenshots here)*
+![Interactive Entity Grounding](assets/demo_screenshot.png)
+*Interactive UI comparing original PDF with extracted structured entities.*
 
 ## 🧪 Example: Processing Legal Documents
 
