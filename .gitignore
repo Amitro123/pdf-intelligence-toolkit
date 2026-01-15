@@ -1,0 +1,40 @@
+# Proprietary Data (NEVER COMMIT!)
+data/
+*.jsonl
+sample_pdfs/
+output/*.json
+output/*.jsonl
+
+# Only allow example outputs
+!output/examples/.gitkeep
+
+# All PDFs
+*.pdf
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+
+# OCR temporary
+*.png.tmp
+*.pdf.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/

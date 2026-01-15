@@ -1,0 +1,16 @@
+# Core dependencies
+google-generativeai>=0.3.0
+pytesseract>=0.3.10
+pdf2image>=1.16.0
+Pillow>=10.0.0
+
+# LangExtract (Google)
+langextract>=0.1.0  # or git+https://github.com/google/langextract.git
+
+# Data processing
+pandas>=2.0.0
+networkx>=3.0  # for graph analysis (optional)
+jsonlines>=3.0.0
+
+# Utilities
+python-dotenv>=1.0.0
